@@ -1,5 +1,12 @@
 # Spacewalk: a Stellar bridge
 
+> [!WARNING]
+> **Spacewalk is retired and no longer maintained.** The bridge between Stellar and Pendulum no longer operates,
+> and this repository gets no further updates.
+>
+> We [announced the end of the bridge](https://satoshipay.medium.com/vortex-accelerates-base-migration-global-corridors-and-the-era-of-agentic-commerce-7be5a59e2911) in June 2026 as part of our move to Base.
+> [Pendulum referendum 81](https://pendulum.polkassembly.io/referendum/81) moved out the remaining vault collateral in August 2026.
+
 This repository contains the pallets needed to set up spacewalk as well as a standalone chain configured to run and test
 the spacewalk bridge.
 
